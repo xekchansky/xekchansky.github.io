@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xekchansky — projects · проекты</title>
+<meta name="description" content="Проекты xekchansky: кроссплатформенная заставка на Rust, реализация дебайеринга и исследование задачи N тел. Projects by xekchansky: a Rust screen saver, a debayering implementation and an N-body study.">
+<link rel="canonical" href="https://xekchansky.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="xekchansky — projects · проекты">
+<meta property="og:description" content="A cross-platform Rust screen saver, a debayering implementation and an N-body study.">
+<meta property="og:url" content="https://xekchansky.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="xekchansky — projects · проекты">
+<meta name="twitter:description" content="A cross-platform Rust screen saver, a debayering implementation and an N-body study.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 24px 64px;
+    background: #0b0b10;
+    color: #e8e8ee;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  .page { max-width: 860px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 2rem; letter-spacing: -0.02em; }
+  .headline { margin: 0 0 8px; color: #a9a9b8; }
+  .contacts { margin: 0 0 32px; }
+  .rule {
+    height: 3px;
+    width: 64px;
+    margin: 0 0 28px;
+    border: 0;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #ff5f6d, #ffc371, #47e5bc, #6a8dff);
+  }
+  a { color: #9ecbff; text-decoration: none; }
+  a:hover, a:focus { text-decoration: underline; }
+  main { display: grid; gap: 20px; }
+  article { border: 1px solid #262633; border-radius: 12px; padding: 20px 22px; }
+  article h2 { margin: 0 0 4px; font-size: 1.2rem; }
+  article h2 a { color: #ffffff; }
+  .meta { margin: 0 0 12px; color: #8f8fa3; font-size: 0.85rem; }
+  .ru { margin: 0 0 6px; }
+  .en { margin: 0 0 14px; color: #b7b7c6; }
+  .links { margin: 0; font-size: 0.95rem; }
+  footer { margin-top: 40px; color: #a9a9b8; font-size: 0.95rem; }
+  footer p { margin: 4px 0; }
+  @media (max-width: 640px) {
+    body { padding: 32px 16px 48px; }
+    article { padding: 16px; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://xekchansky.github.io/",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "xekchansky",
+    "url": "https://github.com/xekchansky",
+    "email": "mailto:xekchansky@gmail.com",
+    "sameAs": ["https://github.com/xekchansky", "https://t.me/xekchansky"]
+  },
+  "about": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "SoftwareSourceCode",
+          "name": "Strange Attractor Screensaver",
+          "description": "A cross-platform screen saver that integrates a chaotic trajectory in real time and draws it as a fading ribbon.",
+          "codeRepository": "https://github.com/xekchansky/strange-attractor-screensaver",
+          "programmingLanguage": "Rust",
+          "url": "https://xekchansky.github.io/strange-attractor-screensaver/"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "SoftwareSourceCode",
+          "name": "Debayering",
+          "description": "A demosaicing implementation of guided upsampled residual interpolation.",
+          "codeRepository": "https://github.com/xekchansky/Debayering",
+          "programmingLanguage": "Python"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "SoftwareSourceCode",
+          "name": "N-body problem",
+          "description": "Brute force versus Barnes-Hut for the N-body problem.",
+          "codeRepository": "https://github.com/xekchansky/N-body-problem",
+          "programmingLanguage": "Python"
+        }
+      }
+    ]
+  }
+}
+</script>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>xekchansky</h1>
+    <p class="headline">Computer vision · image processing · numerical simulation</p>
+    <p class="contacts">
+      <a href="mailto:xekchansky@gmail.com">xekchansky@gmail.com</a> ·
+      <a href="https://t.me/xekchansky" rel="me">Telegram @xekchansky</a>
+    </p>
+    <hr class="rule">
+  </header>
+
+  <main>
+    <article>
+      <h2><a href="https://github.com/xekchansky/strange-attractor-screensaver">Strange Attractor Screensaver</a></h2>
+      <p class="meta">Rust · wgpu · macOS · Windows · Linux · Android · Web</p>
+      <p class="ru" lang="ru">Кроссплатформенная заставка: хаотическая траектория интегрируется в реальном времени и рисуется лентой с затуханием. Один движок на Rust и wgpu для macOS, Windows, Linux, Android и браузера.</p>
+      <p class="en" lang="en">A cross-platform screen saver that integrates a chaotic trajectory in real time and draws it as a fading ribbon: one Rust + wgpu engine for macOS, Windows, Linux, Android and the browser.</p>
+      <p class="links">
+        <a href="https://xekchansky.github.io/strange-attractor-screensaver/">Live demo</a> ·
+        <a href="https://github.com/xekchansky/strange-attractor-screensaver/releases">Releases</a> ·
+        <a href="https://github.com/xekchansky/strange-attractor-screensaver">Source</a>
+      </p>
+    </article>
+
+    <article>
+      <h2><a href="https://github.com/xekchansky/Debayering">Debayering</a></h2>
+      <p class="meta">Python · Jupyter</p>
+      <p class="ru" lang="ru">Реализация дебайеринга на основе guided upsampled residual interpolation: тетрадки, повторяющие статью и сравнивающие качество восстановления.</p>
+      <p class="en" lang="en">A demosaicing implementation of guided upsampled residual interpolation, with notebooks that reproduce the paper and compare reconstruction quality.</p>
+      <p class="links">
+        <a href="https://github.com/xekchansky/Debayering">Source</a> ·
+        <a href="http://www.ok.sc.e.titech.ac.jp/res/DM/RI.pdf">Paper</a>
+      </p>
+    </article>
+
+    <article>
+      <h2><a href="https://github.com/xekchansky/N-body-problem">N-body problem</a></h2>
+      <p class="meta">Python · Jupyter</p>
+      <p class="ru" lang="ru">Сравнение brute force и Barnes–Hut для задачи N тел: скорость итераций, дрейф центра масс, визуализация динамики.</p>
+      <p class="en" lang="en">Brute force versus Barnes–Hut for the N-body problem: iteration speed, centre-of-mass drift and a visualisation of the dynamics.</p>
+      <p class="links">
+        <a href="https://github.com/xekchansky/N-body-problem">Source</a> ·
+        <a href="https://user-images.githubusercontent.com/34571369/173067363-6adf3f9f-8a1c-401f-9184-993f419c501a.mp4">Example video</a>
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <p lang="en"><a href="https://github.com/xekchansky?tab=repositories">More repositories on GitHub →</a></p>
+    <p lang="ru"><a href="https://github.com/xekchansky?tab=repositories">Все репозитории на GitHub →</a></p>
+  </footer>
+</div>
+</body>
+</html>
